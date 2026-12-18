@@ -8,6 +8,7 @@ Final-year **Information Technology** diploma student at **Government Polytechni
 
 ## 📌 Projects
 
+- 🏏 **[Auction XI 2027](https://github.com/omi77753/auction-xi-2027)** — Browser cricket auction game: retain core players, bid against AI owners, play a full season with 2D animated batting and bowling. ▶️ **[Play it live](https://omi77753.github.io/auction-xi-2027/)**
 - 📚 **[Library Management System](https://github.com/omi77753/pyhton-project)** — CLI app in Python with user login, book borrow/return, JSON persistence, a `match-case` menu and pytest tests. My Harvard CS50P final project. 🎬 [Demo video](https://youtu.be/soFGzQ0L_-c)
 - ⌨️ **[TypeHead — Typing Speed Test & Arcade](https://github.com/omi77753/typing-practice)** — Premium typing speed test and arcade game in vanilla HTML/CSS/JS.
 - 🏬 **[Mall Management System](https://github.com/omi77753/mall-management-system)** — C++ console app for shop item and billing management with file-based persistence.
@@ -15,7 +16,7 @@ Final-year **Information Technology** diploma student at **Government Polytechni
 
 ## 📬 Reach me
 
-- 💼 LinkedIn: add your profile link here
-- 📧 Email: add your email here
+- 💼 LinkedIn: https://www.linkedin.com/in/om-kandari-64493a267
+- 📧 Email: omiofficial50@gmail.com
 
-*Currently grinding CS50P problem sets and prepping for Java & E-Commerce exams. Always building.*
+*Final-year diploma student, building projects and prepping for exams. Always building.*
